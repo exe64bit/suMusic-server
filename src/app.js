@@ -13,6 +13,7 @@ import authRouter from "./modules/auth/auth.routes.js";
 import songRouter from "./modules/songs/song.routes.js";
 
 const app = express();
+app.set("trust proxy", 1);
 
 const allowedOrigins = env.CLIENT_URL.split(",")
   .map((origin) => origin.trim())
@@ -52,7 +53,7 @@ app.use(
   })
 );
 
-app.use((req, res, next) => {
+app.use("/api", (req, res, next) => {
   const host = req.get("host");
   const sameOrigin = host ? `${req.protocol}://${host}` : null;
 
