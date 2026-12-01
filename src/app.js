@@ -18,7 +18,7 @@ const allowedOrigins = env.CLIENT_URL.split(",")
   .map((origin) => origin.trim())
   .filter(Boolean);
 
-const clientDistPath = path.resolve(import.meta.dirname, "../../client/dist");
+const clientDistPath = path.resolve(import.meta.dirname, "dist");
 const clientIndexPath = path.join(clientDistPath, "index.html");
 
 const isProduction = env.NODE_ENV === "production";
