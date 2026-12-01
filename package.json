@@ -1,0 +1,37 @@
+{
+  "name": "sumusic-server",
+  "version": "1.0.0",
+  "description": "Backend REST API for personal music streaming platform",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "music",
+    "streaming",
+    "express",
+    "mongodb",
+    "mongoose",
+    "imagekit"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "@imagekit/nodejs": "^7.15.0",
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.1",
+    "multer": "^2.5.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
